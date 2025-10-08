@@ -1,0 +1,24 @@
+[project]
+name = "nba"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Xuzhejia",email = "Xuzhejia@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "disutils (>=1.4.32.post2,<2.0.0)",
+    "django (>=5.2,<6.0)",
+    "djangorestframework (>=3.16,<4.0)",
+    "mysqlclient (>=2.2.7,<3.0.0)",
+    "pymysql (>=1.1.2,<2.0.0)",
+    "cryptography (>=46.0.2,<47.0.0)",
+    "python-dotenv (>=1.1.1,<2.0.0)",
+    "drf-spectacular (>=0.28.0,<0.29.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
